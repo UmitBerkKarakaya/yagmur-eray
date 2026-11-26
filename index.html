@@ -195,7 +195,7 @@ h1,h2{font-size:inherit;font-weight:inherit}
       </div>
       <div class="actions">
         <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0ncek%20Arena%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara" target="_blank" rel="noreferrer">Yol Tarifi Al</a>
-        <a class="btn btn-ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ya%C4%9Fmur%20%26%20Eray%20D%C3%BC%C4%9F%C3%BCn%C3%BC&amp;dates=20270109T160000Z/20270109T210000Z&amp;details=Ba%C5%9Flang%C4%B1%C3%A7%2019%3A00%0ANikah%2019%3A30%0AYemek%2020%3A00&amp;location=%C4%B0ncek%20Arena%2C%20%C4%B0ncek%20Mah.%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204/A%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara&amp;ctz=Europe/Istanbul" target="_blank" rel="noreferrer">Takvime Ekle</a>
+        <a class="btn btn-ghost" id="takvim" href="dugun.ics" download="dugun.ics">Takvime Ekle</a>
       </div>
     </section>
 
@@ -247,6 +247,16 @@ h1,h2{font-size:inherit;font-weight:inherit}
   };
   guncelle();
   zamanlayici = setInterval(guncelle, 1000);
+
+  /* ---- Takvim: iPhone/iPad/Mac kendi takvimini açar, diğerleri Google Takvim ---- */
+  const GOOGLE_TAKVIM = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ya%C4%9Fmur%20%26%20Eray%20D%C3%BC%C4%9F%C3%BCn%C3%BC&dates=20270109T160000Z/20270109T210000Z&details=Ba%C5%9Flang%C4%B1%C3%A7%2019%3A00%0ANikah%2019%3A30%0AYemek%2020%3A00&location=%C4%B0ncek%20Arena%2C%20%C4%B0ncek%20Mah.%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204/A%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara&ctz=Europe/Istanbul";
+  if (!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)) {
+    const t = el("takvim");
+    t.href = GOOGLE_TAKVIM;
+    t.removeAttribute("download");
+    t.target = "_blank";
+    t.rel = "noreferrer";
+  }
 
   /* ---- LCV formu ---- */
   const form = el("rsvp");
