@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fdfbf7">
+<title>Yağmur &amp; Eray · Düğün Davetiyesi</title>
+<meta name="description" content="Yağmur &amp; Eray düğününe davetlisiniz — 9 Ocak 2027 Cumartesi, İncek Arena, Ankara.">
+<meta property="og:title" content="Yağmur &amp; Eray · Düğün Davetiyesi">
+<meta property="og:description" content="9 Ocak 2027 Cumartesi · İncek Arena — Ankara">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fdfbf7'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-style='italic' font-size='42' text-anchor='middle' fill='%2396783e'%3E%26%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@300;400&amp;display=swap">
+<style>
+/*
+  VOICE: zarif, sakin, resmi bir düğün davetiyesi
+  IDEA: kalın kâğıda basılmış, altın çerçeveli davetiye kartı
+  PICTURE: çizilerek açılan defne dalı ve arkada silik büyük "&"
+  COLOUR and TYPE: kâğıt beyazı, mürekkep, altın/bronz, defne yeşili; Cormorant Garamond + Jost
+  LAYOUT: tek sütun, ortalı; tam ekran kapak, ardından ayraçlarla bölünmüş bölümler
+*/
+:root{
+  color-scheme:light;
+  --kagit:#fdfbf7;--murekkep:#45413a;--soluk:#6f695d;--altin:#c9ae79;--bronz:#96783e;--defne:#8a9b84;
+  --serif:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;border:0 solid}
+html{-webkit-text-size-adjust:100%;line-height:1.5;-webkit-tap-highlight-color:transparent}
+body{background:var(--kagit) linear-gradient(180deg,#fffefb 0%,var(--kagit) 30rem);color:var(--murekkep);font-family:var(--sans);text-align:center;overflow-x:clip;min-height:100vh}
+a{color:inherit;text-decoration:inherit}
+svg{display:block}
+input,button{font:inherit;color:inherit;letter-spacing:inherit;background:transparent;border-radius:0}
+h1,h2{font-size:inherit;font-weight:inherit}
+::selection{background:rgba(201,174,121,.4)}
+
+.frame{position:fixed;inset:12px;border:1px solid rgba(201,174,121,.6);pointer-events:none;z-index:10}
+.frame::after{content:"";position:absolute;inset:4px;border:1px solid rgba(201,174,121,.28)}
+
+.hero{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:92vh;min-height:92svh;padding:5rem 1.5rem 3rem;overflow:hidden}
+.ghost-amp{position:absolute;top:50%;left:50%;translate:-50% -54%;font-family:var(--serif);font-style:italic;line-height:1;font-size:clamp(24rem,58vw,46rem);color:rgba(150,120,62,.06);pointer-events:none;user-select:none;-webkit-user-select:none}
+.laurel{width:min(340px,74vw);margin-bottom:2rem;overflow:visible}
+.stem{fill:none;stroke:var(--defne);stroke-width:1.4px;stroke-linecap:round}
+.leaf-s{fill:none;stroke:var(--defne);stroke-width:1.1px}
+.leaf-f{fill:rgba(138,155,132,.22)}
+.eyebrow{letter-spacing:.42em;text-indent:.42em;text-transform:uppercase;color:var(--bronz);font-size:.72rem;font-weight:300}
+.names{font-family:var(--serif);margin:1.8rem 0 1.6rem;font-weight:400;line-height:1.02}
+.name{display:block;letter-spacing:.04em;font-size:clamp(3.4rem,14vw,6.8rem)}
+.amp{display:flex;justify-content:center;align-items:center;gap:1rem;margin:.6rem 0;color:var(--bronz);font-size:clamp(2rem,7.5vw,3.4rem);font-style:italic}
+.amp::before,.amp::after{content:"";width:clamp(1.8rem,6vw,2.6rem);height:1px;background:rgba(201,174,121,.55)}
+.tarih{font-family:var(--serif);font-size:clamp(1.15rem,4vw,1.4rem);font-style:italic}
+.mekan-satir{margin-top:.7rem;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;color:var(--soluk);font-size:.72rem;font-weight:300}
+
+.sheet{width:min(40rem,90vw);margin:0 auto;padding-bottom:2rem}
+.families{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr));gap:2rem 1rem;margin-bottom:2.25rem}
+.parents{font-family:var(--serif);font-size:1.35rem;font-weight:500}
+.surname{margin-top:.35rem;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;color:var(--soluk);font-size:.68rem}
+.kin{margin:1.1rem 0 .15rem;font-family:var(--serif);color:var(--soluk);font-size:1.05rem;font-style:italic}
+.child{font-family:var(--serif);font-size:2rem;font-weight:600}
+.invite-text{max-width:34ch;margin:0 auto;font-family:var(--serif);font-size:1.2rem;font-style:italic;line-height:1.7}
+.rule{position:relative;width:5.5rem;height:1px;margin:3rem auto;border:0;background:var(--altin)}
+.rule::after{content:"";position:absolute;top:50%;left:50%;width:5px;height:5px;translate:-50% -50%;rotate:45deg;background:var(--altin)}
+.label{margin-bottom:1.4rem;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;color:var(--bronz);font-size:.68rem}
+
+.countdown,.saatler{display:flex;justify-content:center;gap:clamp(1.2rem,6vw,2.8rem)}
+.unit,.saat-item{display:flex;flex-direction:column;gap:.3rem}
+.num{font-family:var(--serif);font-variant-numeric:lining-nums tabular-nums;font-size:clamp(2rem,8vw,3rem);font-weight:500;line-height:1}
+.unit-label,.saat-label{letter-spacing:.25em;text-indent:.25em;text-transform:uppercase;color:var(--soluk);font-size:.6rem}
+.bugun{font-family:var(--serif);font-size:2rem;font-style:italic}
+
+.venue-name{font-family:var(--serif);font-size:2.1rem;font-weight:500;line-height:1.2}
+.addr{margin-top:.7rem;color:var(--soluk);font-size:.92rem;font-weight:300;line-height:1.7}
+.venue-date{margin-top:.9rem;font-family:var(--serif);font-size:1.15rem;font-style:italic}
+.saatler{margin-top:1.3rem}
+.saat{font-family:var(--serif);font-variant-numeric:lining-nums tabular-nums;font-size:1.4rem;font-weight:500;line-height:1}
+
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;cursor:pointer;transition:background-color .25s,color .25s,transform .25s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:2px solid var(--bronz);outline-offset:3px}
+.btn-solid{background:var(--murekkep);color:var(--kagit)}
+.btn-solid:hover{background:#5a5347}
+.btn-ghost{border:1px solid rgba(150,120,62,.55)}
+.btn-ghost:hover{background:rgba(201,174,121,.2)}
+
+.rsvp-hint{max-width:30ch;margin:-.4rem auto 1.6rem;font-family:var(--serif);color:var(--soluk);font-size:1.1rem;font-style:italic;line-height:1.6}
+.rsvp{display:flex;flex-direction:column;gap:1.4rem;max-width:19rem;margin:0 auto}
+.hp{position:absolute;left:-9999px}
+.field{display:flex;flex-direction:column;gap:.45rem;text-align:left}
+.field span{letter-spacing:.25em;text-transform:uppercase;color:var(--bronz);font-size:.62rem}
+.field input{border:0;border-bottom:1px solid rgba(201,174,121,.5);padding:.45rem .1rem;font-family:var(--serif);color:var(--murekkep);font-size:1.15rem;width:100%}
+.field input::placeholder{color:rgba(111,105,93,.5)}
+.field input:focus{outline:none;border-bottom-color:var(--bronz);box-shadow:0 1px 0 var(--bronz)}
+.rsvp .btn{align-self:center}
+.rsvp-err{color:#a4483d;font-size:.85rem}
+.rsvp-done{font-family:var(--serif);font-size:1.35rem;font-style:italic}
+.done-box{display:flex;flex-direction:column;align-items:center;gap:1rem}
+.done-box .rsvp-hint{margin:0 auto}
+.done-box .actions{margin-top:.4rem}
+
+.foot{padding:3rem 1.5rem 2.5rem;letter-spacing:.28em;text-indent:.28em;text-transform:uppercase;color:var(--soluk);font-size:.7rem}
+
+@media (prefers-reduced-motion:no-preference){
+  .stem{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s .3s forwards}
+  .leaves{opacity:0;animation:bloom 1.1s 1.3s forwards}
+  .reveal-1{animation:rise .9s .5s both}
+  .reveal-2{animation:rise .9s .9s both}
+  .reveal-3{animation:rise .9s 1.6s both}
+  @supports (animation-timeline:view()){
+    .sheet section,.sheet .invite-text,.sheet .rule{animation:rise-scroll linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  }
+}
+@keyframes rise{0%{opacity:0;filter:blur(4px);transform:translateY(14px)}to{opacity:1;filter:none;transform:none}}
+@keyframes rise-scroll{0%{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes bloom{0%{opacity:0;translate:0 4px}to{opacity:1;translate:0}}
+</style>
+</head>
+<body>
+<div class="frame" aria-hidden="true"></div>
+<main>
+  <section class="hero">
+    <span class="ghost-amp" aria-hidden="true">&amp;</span>
+    <svg class="laurel" viewBox="-4 0 288 90" aria-hidden="true">
+      <defs>
+        <g id="dal">
+          <path class="stem" pathLength="1" d="M12 74 C60 68 102 36 138 24"></path>
+          <g class="leaves">
+            <path class="leaf-s" transform="translate(33 70) rotate(-19) scale(0.9)" d="M0 0 C6 -9 14 -13 22 -12 C16 -3 8 1 0 0 Z"></path>
+            <path class="leaf-f" transform="translate(52 64) rotate(42) scale(0.95)" d="M0 0 C6 -9 14 -13 22 -12 C16 -3 8 1 0 0 Z"></path>
+            <path class="leaf-s" transform="translate(74 54) rotate(-28)" d="M0 0 C6 -9 14 -13 22 -12 C16 -3 8 1 0 0 Z"></path>
+            <path class="leaf-f" transform="translate(95 44) rotate(36) scale(1.05)" d="M0 0 C6 -9 14 -13 22 -12 C16 -3 8 1 0 0 Z"></path>
+            <path class="leaf-s" transform="translate(112 35) rotate(-30) scale(0.9)" d="M0 0 C6 -9 14 -13 22 -12 C16 -3 8 1 0 0 Z"></path>
+            <path class="leaf-f" transform="translate(126 28) rotate(40) scale(0.95)" d="M0 0 C6 -9 14 -13 22 -12 C16 -3 8 1 0 0 Z"></path>
+            <path class="leaf-s" transform="translate(135 24) rotate(-24) scale(0.8)" d="M0 0 C6 -9 14 -13 22 -12 C16 -3 8 1 0 0 Z"></path>
+          </g>
+        </g>
+      </defs>
+      <use href="#dal" transform="translate(-14 0)"></use>
+      <use href="#dal" transform="translate(294 0) scale(-1 1)"></use>
+    </svg>
+    <p class="eyebrow reveal-1">Düğünümüze Davetlisiniz</p>
+    <h1 class="names">
+      <span class="name reveal-2">Yağmur</span>
+      <span class="amp reveal-2">&amp;</span>
+      <span class="name reveal-2">Eray</span>
+    </h1>
+    <p class="tarih reveal-3">9 Ocak 2027 · Cumartesi</p>
+    <p class="mekan-satir reveal-3">İncek Arena — Ankara</p>
+  </section>
+
+  <div class="sheet">
+    <hr class="rule">
+    <section class="families">
+      <div>
+        <p class="parents">Küçükbayram</p>
+        <p class="surname">Ailesi</p>
+        <p class="kin">kızları</p>
+        <p class="child">Yağmur</p>
+      </div>
+      <div>
+        <p class="parents">Sağlıcak</p>
+        <p class="surname">Ailesi</p>
+        <p class="kin">oğulları</p>
+        <p class="child">Eray</p>
+      </div>
+    </section>
+    <p class="invite-text">Hayatlarımızı birleştireceğimiz bu mutlu günde sizleri de yanımızda görmekten onur duyarız.</p>
+
+    <hr class="rule">
+    <section>
+      <p class="label">Mutlu Güne Kalan</p>
+      <div id="sayac">
+        <div class="countdown">
+          <div class="unit"><span class="num" id="gun">–</span><span class="unit-label">Gün</span></div>
+          <div class="unit"><span class="num" id="saat">–</span><span class="unit-label">Saat</span></div>
+          <div class="unit"><span class="num" id="dakika">–</span><span class="unit-label">Dakika</span></div>
+          <div class="unit"><span class="num" id="saniye">–</span><span class="unit-label">Saniye</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+    <section>
+      <p class="label">Düğün Töreni</p>
+      <h2 class="venue-name">İncek Arena</h2>
+      <p class="addr">İncek Mah., Türkan Şoray Cd. No: 4/A<br>06830 Gölbaşı / Ankara</p>
+      <p class="venue-date">9 Ocak 2027 Cumartesi</p>
+      <div class="saatler">
+        <div class="saat-item"><span class="saat">19:00</span><span class="saat-label">Başlangıç</span></div>
+        <div class="saat-item"><span class="saat">19:30</span><span class="saat-label">Nikah</span></div>
+        <div class="saat-item"><span class="saat">20:00</span><span class="saat-label">Yemek</span></div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0ncek%20Arena%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara" target="_blank" rel="noreferrer">Yol Tarifi Al</a>
+        <a class="btn btn-ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ya%C4%9Fmur%20%26%20Eray%20D%C3%BC%C4%9F%C3%BCn%C3%BC&amp;dates=20270109T160000Z/20270109T210000Z&amp;details=Ba%C5%9Flang%C4%B1%C3%A7%2019%3A00%0ANikah%2019%3A30%0AYemek%2020%3A00&amp;location=%C4%B0ncek%20Arena%2C%20%C4%B0ncek%20Mah.%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204/A%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara&amp;ctz=Europe/Istanbul" target="_blank" rel="noreferrer">Takvime Ekle</a>
+      </div>
+    </section>
+
+    <hr class="rule">
+    <section>
+      <p class="label">LCV — Katılım Bildirimi</p>
+      <p class="rsvp-hint">Düğünümüze katılacaksanız, lütfen aşağıdaki formu doldurunuz.</p>
+      <div id="lcv">
+        <form class="rsvp" id="rsvp" novalidate>
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="field"><span>Ad Soyad</span><input type="text" name="ad" id="f-ad" required maxlength="100" autocomplete="name"></label>
+          <label class="field"><span>Telefon</span><input type="tel" name="telefon" id="f-tel" required maxlength="20" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></label>
+          <label class="field"><span>Kişi Sayısı</span><input type="number" name="kisi" id="f-kisi" min="1" max="10" value="1" required inputmode="numeric"></label>
+          <p class="rsvp-err" id="rsvp-err" role="alert" hidden></p>
+          <button class="btn btn-solid" type="submit">Gönder</button>
+        </form>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="foot">Yağmur &amp; Eray — 09.01.2027</footer>
+
+<script>
+{
+  /* ---- Ayarlar ---- */
+  const HEDEF = new Date("2027-01-09T19:00:00+03:00").getTime();
+  // LCV yanıtlarının toplandığı Google Form ve soru kimlikleri
+  const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfcZxWKh9KJks6oqrtGIZl-L3GOUxHdxWDs9l9Sou_5m99Mrw/viewform";
+  const ALAN = { ad: "entry.2042755078", telefon: "entry.774256273", kisi: "entry.641547232" };
+
+  /* ---- Geri sayım ---- */
+  const el = id => document.getElementById(id);
+  const iki = n => String(n).padStart(2, "0");
+  let zamanlayici = null;
+  const guncelle = () => {
+    const fark = Math.max(0, Math.floor((HEDEF - Date.now()) / 1000));
+    if (fark === 0) {
+      const p = document.createElement("p");
+      p.className = "bugun";
+      p.textContent = "Bugün!";
+      el("sayac").replaceChildren(p);
+      if (zamanlayici) clearInterval(zamanlayici);
+      return;
+    }
+    el("gun").textContent = String(Math.floor(fark / 86400));
+    el("saat").textContent = iki(Math.floor(fark % 86400 / 3600));
+    el("dakika").textContent = iki(Math.floor(fark % 3600 / 60));
+    el("saniye").textContent = iki(fark % 60);
+  };
+  guncelle();
+  zamanlayici = setInterval(guncelle, 1000);
+
+  /* ---- LCV formu ---- */
+  const form = el("rsvp");
+  const hata = el("rsvp-err");
+  const lcv = el("lcv");
+
+  const hataGoster = msg => { hata.textContent = msg; hata.hidden = false; };
+
+  const formuGoster = () => {
+    lcv.replaceChildren(form);
+    hata.hidden = true;
+  };
+
+  const gonderBtn = form.querySelector('button[type="submit"]');
+
+  /* Orijinal sitedeki gibi tek adımda, arka planda Google Form'a gönderir. */
+  const dogrudanGonder = async veri => {
+    const durdur = new AbortController();
+    const sure = setTimeout(() => durdur.abort(), 12000);
+    try {
+      await fetch(FORM_URL.replace(/viewform$/, "formResponse"), {
+        method: "POST", mode: "no-cors", body: veri, signal: durdur.signal
+      });
+    } finally {
+      clearTimeout(sure);
+    }
+  };
+
+  const tamam = () => {
+    const p = document.createElement("p");
+    p.className = "rsvp-done";
+    p.textContent = "Teşekkürler! Cevabınızı aldık.";
+    lcv.replaceChildren(p);
+  };
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    hata.hidden = true;
+    if (form.website.value) return; // bot tuzağı
+
+    const ad = el("f-ad").value.trim();
+    const tel = el("f-tel").value.trim();
+    const kisi = parseInt(el("f-kisi").value, 10);
+
+    if (!ad) return hataGoster("Lütfen adınızı ve soyadınızı yazın.");
+    if (tel.replace(/\D/g, "").length < 10) return hataGoster("Lütfen geçerli bir telefon numarası yazın.");
+    if (!(kisi >= 1 && kisi <= 10)) return hataGoster("Kişi sayısı 1 ile 10 arasında olmalı.");
+
+    const veri = new URLSearchParams();
+    veri.set(ALAN.ad, ad);
+    veri.set(ALAN.telefon, tel);
+    veri.set(ALAN.kisi, String(kisi));
+
+    gonderBtn.disabled = true;
+    gonderBtn.textContent = "Gönderiliyor…";
+    try {
+      await dogrudanGonder(veri);
+      return tamam();
+    } catch (err) {
+      // Doğrudan gönderim engellendiyse (ör. önizleme ortamı) yedek yola geçilir.
+    } finally {
+      gonderBtn.disabled = false;
+      gonderBtn.textContent = "Gönder";
+    }
+
+    const p = new URLSearchParams({ usp: "pp_url" });
+    p.set(ALAN.ad, ad);
+    p.set(ALAN.telefon, tel);
+    p.set(ALAN.kisi, String(kisi));
+    const link = FORM_URL + "?" + p.toString();
+
+    const kutu = document.createElement("div");
+    kutu.className = "done-box";
+
+    const baslik = document.createElement("p");
+    baslik.className = "rsvp-done";
+    baslik.textContent = "Teşekkürler, " + ad + "!";
+
+    const aciklama = document.createElement("p");
+    aciklama.className = "rsvp-hint";
+    aciklama.textContent = "Son bir adım kaldı: bilgileriniz forma aktarıldı. Açılan sayfada “Gönder”e basarak katılım bildiriminizi tamamlayın.";
+
+    const butonlar = document.createElement("div");
+    butonlar.className = "actions";
+    const gonder = document.createElement("a");
+    gonder.className = "btn btn-solid";
+    gonder.href = link;
+    gonder.target = "_blank";
+    gonder.rel = "noreferrer";
+    gonder.textContent = "Formu Aç ve Gönder";
+    const duzenle = document.createElement("button");
+    duzenle.type = "button";
+    duzenle.className = "btn btn-ghost";
+    duzenle.textContent = "Düzenle";
+    duzenle.addEventListener("click", formuGoster);
+    butonlar.append(gonder, duzenle);
+
+    kutu.append(baslik, aciklama, butonlar);
+    lcv.replaceChildren(kutu);
+  });
+}
+</script>
+</body>
+</html>
