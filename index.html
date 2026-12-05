@@ -81,8 +81,12 @@ h1,h2{font-size:inherit;font-weight:inherit}
 }
 
 .sheet{width:min(40rem,90vw);margin:0 auto;padding-bottom:2rem}
-.families{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(9rem,100%),1fr));gap:2rem .8rem;margin-bottom:2.25rem}
-.parents{font-family:var(--serif);font-size:clamp(1.58rem,1.3rem + 1.1vw,1.8rem);font-weight:500}
+/* Aileler: telefonda alt alta (arada küçük &), geniş ekranda yan yana; çocuk adları aynı hizada */
+.families{display:grid;grid-template-columns:1fr;gap:1.1rem;margin-bottom:2.5rem}
+.families>div{display:flex;flex-direction:column;justify-content:flex-end}
+.families>div+div::before{content:"&";display:block;margin-bottom:1.1rem;font-family:var(--serif);font-style:italic;font-size:1.9rem;line-height:1;color:var(--altin)}
+@media (min-width:34rem){.families{grid-template-columns:1fr 1fr;gap:2rem 1.5rem}.families>div+div::before{content:none}}
+.parents{font-family:var(--serif);font-size:clamp(1.58rem,1.3rem + 1.1vw,1.8rem);font-weight:500;line-height:1.3}
 .surname{margin-top:.35rem;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;color:var(--soluk);font-size:clamp(.78rem,.72rem + .2vw,.84rem)}
 .kin{margin:1.1rem 0 .15rem;font-family:var(--serif);color:var(--soluk);font-size:clamp(1.25rem,1.08rem + .6vw,1.4rem);font-style:italic}
 .child{font-family:var(--serif);font-size:clamp(2.300rem,2.083rem + 0.892vw,2.640rem);font-weight:600}
@@ -309,16 +313,18 @@ html.kilit,html.kilit body{overflow:hidden}
     <hr class="rule">
     <section class="families">
       <div>
-        <p class="parents">Sağlıcak</p>
-        <p class="surname">Ailesi</p>
+        <p class="parents">İlkay Sağlıcak</p>
+        <p class="parents">Raşit Helvacıoğlu</p>
         <p class="kin">kızları</p>
         <p class="child">Yağmur</p>
+        <p class="surname">Helvacıoğlu</p>
       </div>
       <div>
-        <p class="parents">Küçükbayram</p>
-        <p class="surname">Ailesi</p>
+        <p class="parents">Sezer Küçükbayram</p>
+        <p class="parents">Hasan Küçükbayram</p>
         <p class="kin">oğulları</p>
         <p class="child">Eray</p>
+        <p class="surname">Küçükbayram</p>
       </div>
     </section>
     <p class="invite-text">Hayatlarımızı birleştireceğimiz bu mutlu günde sizleri de yanımızda görmekten onur duyarız.</p>
