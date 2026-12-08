@@ -106,6 +106,7 @@ h1,h2{font-size:inherit;font-weight:inherit}
 .addr{margin-top:.7rem;color:var(--soluk);font-size:clamp(1.058rem,0.958rem + 0.410vw,1.214rem);font-weight:300;line-height:1.7}
 .venue-date{margin-top:.9rem;font-family:var(--serif);font-size:clamp(1.322rem,1.198rem + 0.513vw,1.518rem);font-style:italic}
 .saatler{margin-top:1.3rem}
+.yemek-not{margin-top:1.1rem;font-family:var(--serif);font-style:italic;color:var(--soluk);font-size:clamp(1.265rem,1.145rem + 0.490vw,1.452rem)}
 .saat{font-family:var(--serif);font-variant-numeric:lining-nums tabular-nums;font-size:clamp(1.610rem,1.458rem + 0.624vw,1.848rem);font-weight:500;line-height:1}
 
 .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:1.8rem}
@@ -351,9 +352,9 @@ html.kilit,html.kilit body{overflow:hidden}
       <p class="venue-date">9 Ocak 2027 Cumartesi</p>
       <div class="saatler">
         <div class="saat-item"><span class="saat">19:00</span><span class="saat-label">Başlangıç</span></div>
-        <div class="saat-item"><span class="saat">19:30</span><span class="saat-label">Nikah</span></div>
-        <div class="saat-item"><span class="saat">20:00</span><span class="saat-label">Yemek</span></div>
+        <div class="saat-item"><span class="saat">20:00</span><span class="saat-label">Nikah</span></div>
       </div>
+      <p class="yemek-not">Düğünümüz yemeklidir.</p>
       <div class="actions">
         <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0ncek%20Arena%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara" target="_blank" rel="noreferrer">Yol Tarifi Al</a>
         <a class="btn btn-ghost" id="takvim" href="yagmur-eray.ics" download="yagmur-eray.ics">Takvime Ekle</a>
@@ -556,7 +557,7 @@ html.kilit,html.kilit body{overflow:hidden}
   window.addEventListener("scroll", ipucu, { passive: true });
 
   /* ---- Takvim: iPhone/iPad/Mac kendi takvimini açar, diğerleri Google Takvim ---- */
-  const GOOGLE_TAKVIM = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ya%C4%9Fmur%20%26%20Eray%20D%C3%BC%C4%9F%C3%BCn%C3%BC&dates=20270109T160000Z/20270109T210000Z&details=Ba%C5%9Flang%C4%B1%C3%A7%2019%3A00%0ANikah%2019%3A30%0AYemek%2020%3A00&location=%C4%B0ncek%20Arena%2C%20%C4%B0ncek%20Mah.%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204/A%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara&ctz=Europe/Istanbul";
+  const GOOGLE_TAKVIM = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ya%C4%9Fmur%20%26%20Eray%20D%C3%BC%C4%9F%C3%BCn%C3%BC&dates=20270109T160000Z/20270109T210000Z&details=Ba%C5%9Flang%C4%B1%C3%A7%2019%3A00%0ANikah%2020%3A00%0AD%C3%BC%C4%9F%C3%BCn%C3%BCm%C3%BCz%20yemeklidir.&location=%C4%B0ncek%20Arena%2C%20%C4%B0ncek%20Mah.%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204/A%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara&ctz=Europe/Istanbul";
   if (!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)) {
     const t = el("takvim");
     t.href = GOOGLE_TAKVIM;
