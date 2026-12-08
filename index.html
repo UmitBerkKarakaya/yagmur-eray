@@ -57,7 +57,7 @@ h1,h2{font-size:inherit;font-weight:inherit}
 .js:not(.acik) .frame{opacity:0;transition:none}
 .frame::after{content:"";position:absolute;inset:4px;border:1px solid rgba(201,174,121,.28)}
 
-.hero{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:92vh;min-height:92svh;padding:5rem 1.5rem 5.5rem;overflow:hidden}
+.hero{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:92vh;min-height:92svh;padding:5rem 1.5rem 7.5rem;overflow:hidden}
 .ghost-amp{position:absolute;top:50%;left:50%;translate:-50% -54%;font-family:var(--serif);font-style:italic;line-height:1;font-size:clamp(24rem,58vw,46rem);color:rgba(150,120,62,.06);pointer-events:none;user-select:none;-webkit-user-select:none}
 .laurel{width:min(340px,74vw);margin-bottom:2rem;overflow:visible}
 .stem{fill:none;stroke:var(--defne);stroke-width:calc(1.4px * var(--ci,1));stroke-linecap:round}
@@ -71,9 +71,11 @@ h1,h2{font-size:inherit;font-weight:inherit}
 .amp::before,.amp::after{content:"";width:clamp(1.8rem,6vw,2.6rem);height:1px;background:rgba(201,174,121,.55)}
 .tarih{font-family:var(--serif);font-size:clamp(1.32rem,4.6vw,1.61rem);font-style:italic}
 .mekan-satir{margin-top:.7rem;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;color:var(--soluk);font-size:clamp(0.828rem,0.750rem + 0.321vw,0.950rem);font-weight:300}
+/* kısa dikey telefon: kaydırma oku çerçevenin içinde kalsın */
+@media (max-height:700px){.hero{padding-top:3rem}}
 /* yatay ekran (dizüstü, tablet): kapak bölümü ekran yüksekliğine sığsın, "Aşağı kaydırın" görünür kalsın */
 @media (min-aspect-ratio:1/1){
-  .hero{padding-top:clamp(2rem,7vh,5rem);padding-bottom:clamp(4.6rem,10vh,5.5rem)}
+  .hero{padding-top:clamp(1.6rem,5vh,4rem);padding-bottom:clamp(7.2rem,15.5vh,8rem)}
   .laurel{width:min(340px,74vw,38vh);margin-bottom:clamp(1rem,3vh,2rem)}
   .names{margin:clamp(.6rem,1.6vh,1.3rem) 0}
   .name{font-size:clamp(3.2rem,13.5vh,8.2rem)}
@@ -106,7 +108,6 @@ h1,h2{font-size:inherit;font-weight:inherit}
 .addr{margin-top:.7rem;color:var(--soluk);font-size:clamp(1.058rem,0.958rem + 0.410vw,1.214rem);font-weight:300;line-height:1.7}
 .venue-date{margin-top:.9rem;font-family:var(--serif);font-size:clamp(1.322rem,1.198rem + 0.513vw,1.518rem);font-style:italic}
 .saatler{margin-top:1.3rem}
-.yemek-not{margin-top:1.1rem;font-family:var(--serif);font-style:italic;color:var(--soluk);font-size:clamp(1.265rem,1.145rem + 0.490vw,1.452rem)}
 .saat{font-family:var(--serif);font-variant-numeric:lining-nums tabular-nums;font-size:clamp(1.610rem,1.458rem + 0.624vw,1.848rem);font-weight:500;line-height:1}
 
 .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:1.8rem}
@@ -156,10 +157,11 @@ h1,h2{font-size:inherit;font-weight:inherit}
 .foot{padding:3rem 1.5rem 2.5rem;letter-spacing:.28em;text-indent:.28em;text-transform:uppercase;color:var(--soluk);font-size:clamp(0.805rem,0.729rem + 0.312vw,0.924rem)}
 
 /* ---- Kaydırma ipucu ---- */
-.kaydir-kap{position:absolute;left:0;right:0;bottom:calc(1.4rem + env(safe-area-inset-bottom));display:flex;justify-content:center;transition:opacity .5s ease}
+.kaydir-kap{position:absolute;left:0;right:0;bottom:calc(1.1rem + env(safe-area-inset-bottom));display:flex;justify-content:center;transition:opacity .5s ease}
 .kaydirildi .kaydir-kap{opacity:0;pointer-events:none}
-.kaydir{display:inline-flex;align-items:center;gap:.55rem;min-height:40px;padding:.5rem 1.1rem;border-radius:999px;border:1px solid rgba(201,174,121,.55);background:rgba(253,251,247,.85);color:var(--soluk);font-size:clamp(0.759rem,0.687rem + 0.294vw,0.871rem);letter-spacing:.22em;text-indent:.22em;text-transform:uppercase}
-.kaydir svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.kaydir{display:inline-flex;flex-direction:column;align-items:center;gap:.45rem;padding:.4rem 1.2rem;border-radius:1rem;color:var(--soluk);font-size:clamp(0.759rem,0.687rem + 0.294vw,0.871rem);letter-spacing:.22em;text-indent:.22em;text-transform:uppercase}
+.kaydir .ok{display:block;width:clamp(34px,9vw,40px);height:auto;overflow:visible;fill:none;stroke:var(--bronz);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kaydir .ok-1{opacity:.55}
 .kaydir:focus-visible{outline:2px solid var(--bronz);outline-offset:3px}
 
 /* ---- Açılış: oymalı alçı kapılar ---- */
@@ -233,7 +235,9 @@ html.kilit,html.kilit body{overflow:hidden}
   :is(html:not(.js),.acik) .name-2{animation:yaz 1.3s cubic-bezier(.45,.1,.4,1) 2.1s both}
   :is(html:not(.js),.acik) .reveal-3{animation:rise .9s 3.15s both}
   :is(html:not(.js),.acik) .kaydir{animation:rise .8s 3.75s both}
-  :is(html:not(.js),.acik) .kaydir svg{animation:bob 1.8s ease-in-out 4.6s infinite}
+  :is(html:not(.js),.acik) .kaydir .ok{animation:ok-in 1.6s ease-in-out 4.4s infinite}
+  :is(html:not(.js),.acik) .kaydir .ok-1{animation:ok-akis 1.6s ease-in-out 4.4s infinite}
+  :is(html:not(.js),.acik) .kaydir .ok-2{animation:ok-akis 1.6s ease-in-out 4.6s infinite}
 
   @supports (animation-timeline:view()){
     .sheet section,.sheet .invite-text,.sheet .rule{animation:rise-scroll linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
@@ -252,7 +256,8 @@ html.kilit,html.kilit body{overflow:hidden}
 @keyframes parlama{0%{background-position:150% 0}40%,100%{background-position:-50% 0}}
 @keyframes parilti{0%{opacity:0}38%{opacity:.92}100%{opacity:0}}
 @keyframes plaka-isilti{0%{left:-40%;opacity:0}8%{opacity:1}35%{left:120%;opacity:1}36%,100%{left:120%;opacity:0}}
-@keyframes bob{0%,100%{translate:0 0}50%{translate:0 3px}}
+@keyframes ok-in{0%,100%{translate:0 0}50%{translate:0 7px}}
+@keyframes ok-akis{0%,100%{opacity:.3}50%{opacity:1}}
 @keyframes rise{0%{opacity:0;filter:blur(4px);transform:translateY(14px)}to{opacity:1;filter:none;transform:none}}
 @keyframes rise-scroll{0%{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @keyframes draw{to{stroke-dashoffset:0}}
@@ -308,7 +313,7 @@ html.kilit,html.kilit body{overflow:hidden}
     </h1>
     <p class="tarih reveal-3">9 Ocak 2027 · Cumartesi</p>
     <p class="mekan-satir reveal-3">İncek Arena — Ankara</p>
-    <div class="kaydir-kap"><a class="kaydir" href="#davet">Aşağı kaydırın <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v8.5M2.5 6.8 6 10.2l3.5-3.4"/></svg></a></div>
+    <div class="kaydir-kap"><a class="kaydir" href="#davet"><span class="kaydir-yazi">Aşağı kaydırın</span><svg class="ok" viewBox="0 0 32 34" aria-hidden="true"><path class="ok-1" d="M5 5.5l11 10 11-10"/><path class="ok-2" d="M5 17.5l11 10 11-10"/></svg></a></div>
   </section>
 
   <div class="sheet" id="davet">
@@ -352,9 +357,9 @@ html.kilit,html.kilit body{overflow:hidden}
       <p class="venue-date">9 Ocak 2027 Cumartesi</p>
       <div class="saatler">
         <div class="saat-item"><span class="saat">19:00</span><span class="saat-label">Başlangıç</span></div>
+        <div class="saat-item"><span class="saat">19:30</span><span class="saat-label">Yemek</span></div>
         <div class="saat-item"><span class="saat">20:00</span><span class="saat-label">Nikah</span></div>
       </div>
-      <p class="yemek-not">Düğünümüz yemeklidir.</p>
       <div class="actions">
         <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0ncek%20Arena%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara" target="_blank" rel="noreferrer">Yol Tarifi Al</a>
         <a class="btn btn-ghost" id="takvim" href="yagmur-eray.ics" download="yagmur-eray.ics">Takvime Ekle</a>
@@ -557,7 +562,7 @@ html.kilit,html.kilit body{overflow:hidden}
   window.addEventListener("scroll", ipucu, { passive: true });
 
   /* ---- Takvim: iPhone/iPad/Mac kendi takvimini açar, diğerleri Google Takvim ---- */
-  const GOOGLE_TAKVIM = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ya%C4%9Fmur%20%26%20Eray%20D%C3%BC%C4%9F%C3%BCn%C3%BC&dates=20270109T160000Z/20270109T210000Z&details=Ba%C5%9Flang%C4%B1%C3%A7%2019%3A00%0ANikah%2020%3A00%0AD%C3%BC%C4%9F%C3%BCn%C3%BCm%C3%BCz%20yemeklidir.&location=%C4%B0ncek%20Arena%2C%20%C4%B0ncek%20Mah.%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204/A%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara&ctz=Europe/Istanbul";
+  const GOOGLE_TAKVIM = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ya%C4%9Fmur%20%26%20Eray%20D%C3%BC%C4%9F%C3%BCn%C3%BC&dates=20270109T160000Z/20270109T210000Z&details=Ba%C5%9Flang%C4%B1%C3%A7%2019%3A00%0AYemek%2019%3A30%0ANikah%2020%3A00&location=%C4%B0ncek%20Arena%2C%20%C4%B0ncek%20Mah.%2C%20T%C3%BCrkan%20%C5%9Eoray%20Cd.%20No%3A%204/A%2C%2006830%20G%C3%B6lba%C5%9F%C4%B1/Ankara&ctz=Europe/Istanbul";
   if (!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)) {
     const t = el("takvim");
     t.href = GOOGLE_TAKVIM;
